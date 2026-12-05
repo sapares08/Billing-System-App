@@ -1,0 +1,1 @@
+const fs=require('fs');const f='work/android-billing/app/src/main/java/in/billbook/shop/MainActivity.java';let s=fs.readFileSync(f,'utf8');const a='ed.apply();}catch(Exception ignored){}}';if(!s.includes(a))throw Error('Could not find WebView data save');s=s.replace(a,'ed.commit();}catch(Exception ignored){}}');fs.writeFileSync(f,s);
