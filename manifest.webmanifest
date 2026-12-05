@@ -1,0 +1,11 @@
+{
+  "name": "Bill Boss Shop Billing",
+  "short_name": "Bill Boss",
+  "description": "Offline-friendly billing and stock book for your shop",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#123c35",
+  "orientation": "any",
+  "icons": [{"src":"./bill-boss-logo.jpg","sizes":"any","type":"image/jpeg","purpose":"any"}]
+}
